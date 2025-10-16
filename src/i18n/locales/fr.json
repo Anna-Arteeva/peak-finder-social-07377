@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "events": "Événements",
+    "routes": "Itinéraires",
+    "createEvent": "Créer un événement"
+  },
+  "hero": {
+    "title": "Les aventures sont meilleures avec des amis",
+    "description": "Hiking Buddies est une communauté à but non lucratif d'amateurs de plein air et de sport. Rejoignez un prochain événement de randonnée, d'escalade, de cyclisme - ou autre - ou organisez le vôtre et profitez de vos aventures avec des personnes partageant les mêmes idées!",
+    "searchPlaceholder": "Rechercher des événements ou des itinéraires...",
+    "searchButton": "Rechercher"
+  },
+  "mission": {
+    "title": "Ce que nous défendons",
+    "description": "Nous sommes une communauté d'amateurs de sports de plein air et d'explorateurs infatigables de montagnes et nous croyons que c'est plus amusant de le faire ensemble. La plupart des événements sont organisés par des membres passionnés de la communauté, tout comme vous, et sont donc gratuits sauf les frais de transport et personnels.",
+    "learnMore": "En savoir plus sur les règles et valeurs de la communauté →"
+  },
+  "activities": {
+    "hiking": "Randonnée",
+    "climbing": "Escalade",
+    "cycling": "Cyclisme",
+    "waterSports": "Sports nautiques",
+    "allActivities": "Toutes les activités"
+  },
+  "popularRoutes": {
+    "title": "Explorer les itinéraires de randonnée",
+    "exploreMore": "Explorer plus d'itinéraires",
+    "bavaria": "Bavière, Allemagne",
+    "dolomites": "Dolomites, Italie",
+    "swissAlps": "Alpes Suisses",
+    "lakeDistrict": "Lake District, Angleterre",
+    "pyrenees": "Pyrénées, France",
+    "tyrol": "Tyrol, Autriche",
+    "routesCount": "{{count}} itinéraires"
+  },
+  "homeRoutes": {
+    "title": "Explorer les itinéraires de randonnée"
+  },
+  "communities": {
+    "title": "Rejoignez des communautés du monde entier",
+    "membersLabel": "membres",
+    "munich": "Munich",
+    "zurich": "Zurich",
+    "geneva": "Genève",
+    "virginia": "Virginie",
+    "milan": "Milan",
+    "barcelona": "Barcelone",
+    "germany": "Allemagne",
+    "switzerland": "Suisse",
+    "usa": "États-Unis",
+    "italy": "Italie",
+    "spain": "Espagne"
+  },
+  "pastEvents": {
+    "title": "Événements passés"
+  }
+}

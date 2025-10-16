@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "events": "Events",
+    "routes": "Routes",
+    "createEvent": "Create event"
+  },
+  "hero": {
+    "title": "Adventures are better with buddies",
+    "description": "Hiking Buddies is a non-profit community of outdoor and sport lovers. Join an upcoming hiking, climbing, cycling - you name it - event or organise your own and enjoy your adventures with like-minded people!",
+    "searchPlaceholder": "Search events or routes...",
+    "searchButton": "Search"
+  },
+  "mission": {
+    "title": "What we stand for",
+    "description": "We are a community of outdoor sports lovers and restless mountains explorers and we believe it is more fun to do it together. Most of events are organized by passionate community members, just like you, and therefore free of charge except transportation and personal costs.",
+    "learnMore": "More about community rules and values →"
+  },
+  "activities": {
+    "hiking": "Hiking",
+    "climbing": "Climbing",
+    "cycling": "Cycling",
+    "waterSports": "Water sports",
+    "allActivities": "All activities"
+  },
+  "popularRoutes": {
+    "title": "Explore hiking routes",
+    "exploreMore": "Explore more routes",
+    "bavaria": "Bavaria, Germany",
+    "dolomites": "Dolomites, Italy",
+    "swissAlps": "Swiss Alps",
+    "lakeDistrict": "Lake District, England",
+    "pyrenees": "Pyrenees, France",
+    "tyrol": "Tyrol, Austria",
+    "routesCount": "{{count}} routes"
+  },
+  "homeRoutes": {
+    "title": "Explore hiking routes"
+  },
+  "communities": {
+    "title": "Join communities worldwide",
+    "membersLabel": "members",
+    "munich": "Munich",
+    "zurich": "Zurich",
+    "geneva": "Geneva",
+    "virginia": "Virginia",
+    "milan": "Milan",
+    "barcelona": "Barcelona",
+    "germany": "Germany",
+    "switzerland": "Switzerland",
+    "usa": "USA",
+    "italy": "Italy",
+    "spain": "Spain"
+  },
+  "pastEvents": {
+    "title": "Past events"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "events": "Veranstaltungen",
+    "routes": "Routen",
+    "createEvent": "Event erstellen"
+  },
+  "hero": {
+    "title": "Abenteuer sind besser mit Freunden",
+    "description": "Hiking Buddies ist eine gemeinnützige Gemeinschaft von Outdoor- und Sportliebhabern. Nimm an einer bevorstehenden Wander-, Kletter-, Rad- oder anderen Veranstaltung teil oder organisiere deine eigene und genieße deine Abenteuer mit Gleichgesinnten!",
+    "searchPlaceholder": "Events oder Routen suchen...",
+    "searchButton": "Suchen"
+  },
+  "mission": {
+    "title": "Wofür wir stehen",
+    "description": "Wir sind eine Gemeinschaft von Outdoor-Sport-Liebhabern und rastlosen Bergforschern und glauben, dass es mehr Spaß macht, es gemeinsam zu tun. Die meisten Veranstaltungen werden von leidenschaftlichen Community-Mitgliedern wie dir organisiert und sind daher kostenlos, außer Transport und persönliche Kosten.",
+    "learnMore": "Mehr über Community-Regeln und -Werte →"
+  },
+  "activities": {
+    "hiking": "Wandern",
+    "climbing": "Klettern",
+    "cycling": "Radfahren",
+    "waterSports": "Wassersport",
+    "allActivities": "Alle Aktivitäten"
+  },
+  "popularRoutes": {
+    "title": "Wanderrouten erkunden",
+    "exploreMore": "Mehr Routen erkunden",
+    "bavaria": "Bayern, Deutschland",
+    "dolomites": "Dolomiten, Italien",
+    "swissAlps": "Schweizer Alpen",
+    "lakeDistrict": "Lake District, England",
+    "pyrenees": "Pyrenäen, Frankreich",
+    "tyrol": "Tirol, Österreich",
+    "routesCount": "{{count}} Routen"
+  },
+  "homeRoutes": {
+    "title": "Wanderrouten erkunden"
+  },
+  "communities": {
+    "title": "Treten Sie weltweiten Communities bei",
+    "membersLabel": "Mitglieder",
+    "munich": "München",
+    "zurich": "Zürich",
+    "geneva": "Genf",
+    "virginia": "Virginia",
+    "milan": "Mailand",
+    "barcelona": "Barcelona",
+    "germany": "Deutschland",
+    "switzerland": "Schweiz",
+    "usa": "USA",
+    "italy": "Italien",
+    "spain": "Spanien"
+  },
+  "pastEvents": {
+    "title": "Vergangene Veranstaltungen"
+  }
+}

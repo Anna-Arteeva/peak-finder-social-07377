@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "events": "Eventi",
+    "routes": "Percorsi",
+    "createEvent": "Crea evento"
+  },
+  "hero": {
+    "title": "Le avventure sono migliori con gli amici",
+    "description": "Hiking Buddies è una comunità senza scopo di lucro di amanti dell'outdoor e dello sport. Partecipa a un prossimo evento di escursionismo, arrampicata, ciclismo - e molto altro - o organizza il tuo e goditi le tue avventure con persone che la pensano come te!",
+    "searchPlaceholder": "Cerca eventi o percorsi...",
+    "searchButton": "Cerca"
+  },
+  "mission": {
+    "title": "Cosa rappresentiamo",
+    "description": "Siamo una comunità di amanti degli sport outdoor e instancabili esploratori di montagne e crediamo che sia più divertente farlo insieme. La maggior parte degli eventi sono organizzati da membri appassionati della comunità, proprio come te, e quindi gratuiti ad eccezione dei costi di trasporto e personali.",
+    "learnMore": "Maggiori informazioni sulle regole e i valori della comunità →"
+  },
+  "activities": {
+    "hiking": "Escursionismo",
+    "climbing": "Arrampicata",
+    "cycling": "Ciclismo",
+    "waterSports": "Sport acquatici",
+    "allActivities": "Tutte le attività"
+  },
+  "popularRoutes": {
+    "title": "Esplora i percorsi escursionistici",
+    "exploreMore": "Esplora altri percorsi",
+    "bavaria": "Baviera, Germania",
+    "dolomites": "Dolomiti, Italia",
+    "swissAlps": "Alpi Svizzere",
+    "lakeDistrict": "Lake District, Inghilterra",
+    "pyrenees": "Pirenei, Francia",
+    "tyrol": "Tirolo, Austria",
+    "routesCount": "{{count}} percorsi"
+  },
+  "homeRoutes": {
+    "title": "Esplora i percorsi escursionistici"
+  },
+  "communities": {
+    "title": "Unisciti alle comunità in tutto il mondo",
+    "membersLabel": "membri",
+    "munich": "Monaco",
+    "zurich": "Zurigo",
+    "geneva": "Ginevra",
+    "virginia": "Virginia",
+    "milan": "Milano",
+    "barcelona": "Barcellona",
+    "germany": "Germania",
+    "switzerland": "Svizzera",
+    "usa": "USA",
+    "italy": "Italia",
+    "spain": "Spagna"
+  },
+  "pastEvents": {
+    "title": "Eventi passati"
+  }
+}

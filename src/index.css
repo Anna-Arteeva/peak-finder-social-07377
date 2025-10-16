@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hiking Buddies Design System - All colors MUST be HSL */
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 0 0% 100%;
+    --foreground: 200 15% 21%;
+
+    /* Brand colors - Hiking Buddies teal #00AD7D */
+    --brand: 163 100% 34%;
+    --brand-dark: 163 100% 29%;
+    --brand-semitransparent: 163 58% 41%;
+    
+    /* Primary */
+    --primary: 163 100% 34%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 163 100% 28%;
+    
+    /* Secondary */
+    --secondary: 220 23% 96%;
+    --secondary-foreground: 200 15% 21%;
+
+    /* Muted */
+    --muted: 220 23% 96%;
+    --muted-foreground: 200 10% 44%;
+
+    /* Accent colors */
+    --accent: 163 70% 92%;
+    --accent-foreground: 163 100% 24%;
+    --yellow: 42 100% 50%;
+    --red: 8 100% 60%;
+    --blue: 199 100% 50%;
+    --blue-mid: 199 100% 37%;
+    --blue-dark: 206 100% 32%;
+    --pink: 345 100% 60%;
+
+    /* Card */
+    --card: 0 0% 100%;
+    --card-foreground: 200 15% 21%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 15% 21%;
+
+    /* Destructive */
+    --destructive: 8 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border & Input */
+    --border: 220 27% 91%;
+    --input: 220 27% 91%;
+    --ring: 163 100% 34%;
+    --outline: 220 29% 93%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 23% 96%;
+    --sidebar-foreground: 200 15% 21%;
+    --sidebar-primary: 163 100% 34%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 29% 93%;
+    --sidebar-accent-foreground: 200 15% 21%;
+    --sidebar-border: 220 27% 91%;
+    --sidebar-ring: 163 100% 34%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    
+    /* Transitions */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-mulish antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .hover-lift {
+    @apply transition-transform duration-300 hover:-translate-y-1;
+  }
+  
+  .hover-scale {
+    @apply transition-transform duration-300 hover:scale-105;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
