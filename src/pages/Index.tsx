@@ -13,13 +13,14 @@ const Index = () => {
     <div className="min-h-screen flex flex-col">
       <Navigation />
       <main className="flex-1">
-        <Hero />
         <Mission />
         <ActivityTags />
         <PopularRoutes />
         <HomeRoutes />
         <Communities />
         <PastEvents />
+
+        <Hero />
       </main>
       <Footer />
     </div>
