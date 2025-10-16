@@ -21,6 +21,7 @@ import eventSnowPeak from "@/assets/event-snow-peak.jpg";
 import eventAlpineLake from "@/assets/event-alpine-lake.jpg";
 import eventRidgeSunset from "@/assets/event-ridge-sunset.jpg";
 
+
 const SidePanel = () => {
   const upcomingEvents = [
     {
